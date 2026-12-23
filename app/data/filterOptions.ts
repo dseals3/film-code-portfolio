@@ -4,6 +4,7 @@ export const workTypes = [
     "Music Video",
     "Youtube",
     "Vertical",
+    "Event",
     "Software",
 ];
 export const roles = [
