@@ -266,12 +266,12 @@ export const work: Project[] = [
     featured: false
   },
   {
-    slug: "baby-shower",
+    slug: "broden-baby-shower",
     title: "Broden's Baby Shower",
     type: "Event",
     year: "2025",
     description: "Addressed to Broden, the baby-to-come, join the Mother, Father and many family & friends as they celebrate the excitement of their new family member!\n\nCreated at the request of my cousin Ellie (the mother), I wanted a fun & interesting way to document her baby shower, which lead me to this time-capsule idea for her future son. Some day I knew that baby would grow up to really appreciate seeing his loved ones shortly before his birth and reminisce on times he'd spent with each family member that was there, which means a lot to me.",
-    fullVideo: "https://youtu.be/bHpzEs9Fm88",
+    fullVideo: "https://www.youtube.com/embed/bHpzEs9Fm88",
     authorship: "Created Entirely by Damian Seals",
     roles: ["Writer", "Director", "Director of Photography", "Gaffer", "Actor", "Editor", "Colorist"],
     meta: {
