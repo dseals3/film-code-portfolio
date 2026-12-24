@@ -17,6 +17,20 @@ export const work: Project[] = [
     featured: true
   },
   {
+    slug: "vcreversal",
+    title: "VCReversal",
+    type: "Narrative",
+    year: "2026",
+    description: "Reeling after the death of his grandfather, a young man struggles in his grief until he finds a mysterious VHS tape in his grandfather's attic.",
+    fullVideo: "",
+    roles: ["Writer", "Director", "Director of Photography", "Editor", "Colorist"],
+    meta: {
+      tools: ["Sony a7iv", "Lights", "Stands", "Davinci Resolve",]
+    },
+    btsCount: 10,
+    featured: false
+  },
+  {
     slug: "i-need-a-hero",
     title: "I Need a Hero: Life. Pass it on.",
     type: "Commercial",
