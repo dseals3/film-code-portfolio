@@ -21,7 +21,7 @@ export const work: Project[] = [
     title: "VCReversal",
     type: "Narrative",
     year: "2026",
-    description: "Reeling after the death of his grandfather, a young man struggles in his grief until he finds a mysterious VHS tape in his grandfather's attic.",
+    description: "Reeling after the death of his grandfather, a young man struggles in his grief until he finds a mysterious VHS tape in his grandfather's attic.\n\nCurrently in it's festival run, VCReversal is my directorial debut and is not currently allowed to be posted online. Below are the festivals it has screened at so far:\n\n- The New York Science Fiction and Horror Film Festival\n- Short Cuts Indie Film Festival",
     fullVideo: "",
     roles: ["Writer", "Director", "Director of Photography", "Editor", "Colorist"],
     meta: {
